@@ -1,0 +1,2 @@
+# ClaseGitPrueba
+Repositorio de ejemplo
